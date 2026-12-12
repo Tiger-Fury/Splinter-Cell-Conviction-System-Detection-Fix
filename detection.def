@@ -1,0 +1,4 @@
+LIBRARY systemdetection
+EXPORTS
+    GetHardwareInstance=_GetHardwareInstance@0
+    GetScoreInstance=_GetScoreInstance@0
