@@ -2,7 +2,7 @@
 
 ![Splinter Cell Conviction artwork](conviction.png)
 
-A small 32-bit replacement for the original `systemdetection.dll`. It exposes the two functions the game expects and returns no validation data, bypassing the legacy hardware scan. This fixes the startup crash and repeated missing-DLL prompts on the author's Steam installation. Other installations have not been tested.
+A small 32-bit replacement for the original `systemdetection.dll`. It exposes the two functions the game expects and returns no validation data, bypassing the legacy hardware scan. This fixes the startup crash and repeated missing-DLL prompts on the Steam \ Connect installation. Other installations have not been tested.
 
 ## Install
 
